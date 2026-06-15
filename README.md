@@ -1,16 +1,18 @@
-# React + Vite
+## The idea
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The hardest part of learning to code isn't the code. It's attention. Tutorials lose
+people long before the fundamentals land, because the modern attention span gives out
+in seconds.
 
-Currently, two official plugins are available:
+This tool's goal is singular: make a learner's foundation in the language genuinely
+concrete.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The theme is how it gets there. It isn't a flashy coat of paint — it's an
+attention-retention strategy. By wrapping raw fundamentals in a high-aspiration world
+the learner wants to stay inside, it holds focus just long enough to slip in the
+concrete engineering foundations they actually need. The aesthetic is the hook. The
+understanding is the point — and success is measured by what they can do afterward,
+never by time on screen.
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
